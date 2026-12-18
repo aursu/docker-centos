@@ -1,7 +1,7 @@
 ARG rocky=10.3.20261112.0
 FROM ghcr.io/aursu/rockylinux:${rocky}-scm
 
-ARG RUBY_VERSION="3.3.13"
+ARG RUBY_VERSION="3.3.14"
 
 RUN microdnf -y install \
 		--nodocs \

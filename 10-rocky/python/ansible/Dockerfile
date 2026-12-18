@@ -47,8 +47,8 @@ RUN chmod +x /usr/local/bin/docker-entrypoint.sh
 # Left as USER ansible, pip would silently fall back to a --user install into
 # ~/.local, whose bin directory is not.
 RUN /usr/bin/python3.12 -m pip install --no-cache-dir \
-        "ansible-core==2.21.6" \
-        "ansible-dev-tools==26.11.0"
+        "ansible-core==2.21.7" \
+        "ansible-dev-tools==26.11.1"
 
 USER ansible
 WORKDIR /var/ansible

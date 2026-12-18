@@ -7,7 +7,7 @@ LABEL org.opencontainers.image.source=https://github.com/aursu/docker-centos
 # The gh-cli repository keeps only the latest release: once upstream publishes
 # a newer one, this pin stops resolving and the build fails until it is bumped.
 # EPEL also ships an older gh; the exact version selects the gh-cli build.
-ARG GH_VERSION="2.105.0"
+ARG GH_VERSION="2.108.0"
 
 COPY system/etc/yum.repos.d/gh-cli.repo /etc/yum.repos.d/gh-cli.repo
 

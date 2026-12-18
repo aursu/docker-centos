@@ -8,10 +8,10 @@ RUN groupadd -g 1000 node \
   && chmod +x /usr/local/libexec/docker-entrypoint.sh
 
 RUN microdnf -y install \
-    nodejs-1:22.23.4 \
+    nodejs-1:22.23.5 \
     npm \
   && npm install -g \
-    npm@11.4.1 \
+    npm@11.21.3 \
     yarn@1.22.22 \
   && rm -rf /root/.npm \
   && rpm -e nodejs-npm \

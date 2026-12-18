@@ -8,7 +8,7 @@ FROM ghcr.io/aursu/rockylinux:${rocky}-${image}
 # source: microdnf repoquery --available python3 python-unversioned-command
 ARG PYTHON_VERSION="3.12.16"
 # source: https://pypi.org/project/pip/
-ARG PIP_VERSION="26.3"
+ARG PIP_VERSION="26.3.1"
 RUN microdnf -y install \
 		--nodocs \
 		--setopt=install_weak_deps=0 \

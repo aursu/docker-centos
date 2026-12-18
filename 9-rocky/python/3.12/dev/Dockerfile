@@ -33,11 +33,11 @@ RUN microdnf -y install \
 # argcomplete registers into /etc/bash_completion.d rather than `--user`: the
 # packages now serve every user, so the completion should too.
 RUN /usr/bin/python3.12 -m pip install --no-cache-dir \
-            "PyYAML==6.0.3" \
+            "PyYAML==6.0.5" \
             "pytest==9.2.0" \
-            "argcomplete==3.7.2" \
+            "argcomplete==3.9.1" \
             "PyJWT[crypto]==2.15.1" \
-            "cryptography==50.0.2" \
+            "cryptography==51.0.1" \
     && activate-global-python-argcomplete --dest=/etc/bash_completion.d
 
 USER ansible

@@ -11,7 +11,7 @@ FROM ghcr.io/aursu/rockylinux:${rocky}-scm
 # source: microdnf repoquery --available python3.12
 ARG PYTHON_VERSION="3.12.16"
 # source: https://pypi.org/project/pip/
-ARG PIP_VERSION="26.3"
+ARG PIP_VERSION="26.3.1"
 RUN microdnf -y install \
 		python3.12-${PYTHON_VERSION} \
     && microdnf clean all && rm -rf /var/cache/dnf /var/lib/rpm/__db* \
