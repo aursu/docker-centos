@@ -3,9 +3,9 @@ ARG image=webdev
 FROM ghcr.io/aursu/rockylinux:${rocky}-${image}
 
 ARG NODE_VERSION="24.x"
-ARG NODEJS_VERSION="24.22.3"
+ARG NODEJS_VERSION="24.24.0"
 ARG NPM_VERSION="12.2.3"
-ARG YARN_VERSION="4.18.1"
+ARG YARN_VERSION="4.19.0"
 
 LABEL org.opencontainers.image.source=https://github.com/aursu/docker-centos
 
