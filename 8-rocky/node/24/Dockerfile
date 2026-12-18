@@ -2,7 +2,7 @@ ARG rocky=8.10.20240528
 FROM ghcr.io/aursu/rockylinux:${rocky}-web
 
 ARG NODE_VERSION="24.x"
-ARG NODEJS_VERSION="24.22.1"
+ARG NODEJS_VERSION="24.24.0"
 
 LABEL org.opencontainers.image.source=https://github.com/aursu/docker-centos
 

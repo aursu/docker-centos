@@ -9,10 +9,10 @@ RUN groupadd -g 1000 node \
 
 RUN microdnf -y module enable nodejs:22 \
   && microdnf -y install \
-    nodejs-1:22.23.2 \
+    nodejs-1:22.23.5 \
     npm \
   && npm install -g \
-    npm@11.4.1 \
+    npm@11.21.3 \
     yarn@1.22.22 \
   && rm -rf /root/.npm \
   && rpm -e npm \
